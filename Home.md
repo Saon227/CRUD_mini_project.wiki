@@ -13,12 +13,13 @@ D (Delete) : 추가된 과목을 삭제하는 기능
 검색(교수님) :교수명으로 검색하는 기능    
 검색(학점) : 학점으로 검색하는 기능   
 ## 구조체 설계
-typedef struct {   
-> char name[20]; // 수업명    
-> char profname[20]; // 교수님 성함   
-> float credit; // 학점   
-> int period; // 교시   
-} Class;
+
+    typedef struct {   
+        char name[20]; // 수업명    
+        char profname[20]; // 교수님 성함   
+        float credit; // 학점   
+        int period; // 교시   
+    } Class;
 
 # 3. 구현
 
