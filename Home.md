@@ -37,6 +37,19 @@ Select : 목록 중 원하는 번호를 선택하는 기능
     void searchProf(Class *c, int count);
     void searchCredit(Class *c, int count);
 
+## 파일
+
+    main.c    
+    crud.h    
+    crud.c    
+    manager.h    
+    manager.c    
+    data.h    
+    data.c    
+
+crud 파일 -> crud 함수    
+manager 파일 -> list, select, search 함수    
+data 파일 -> 파일 저장, 불러오기 함수    
 
 # 3. 구현
 
