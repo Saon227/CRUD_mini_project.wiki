@@ -23,6 +23,21 @@ Select : 목록 중 원하는 번호를 선택하는 기능
         int period; // 교시   
     } Class;
 
+## 함수 선언
+
+    void listClass(Class *c, int count);
+    int selectDataNo(Class *c, int count);
+    int addClass(Class *c);
+    void readClass(Class c);
+    int updateClass(Class *c);
+    int deleteClass(Class *c);
+    void saveData(Class *c, int count);
+    int loadData(Class *c);
+    void searchClass(Class *c, int count);
+    void searchProf(Class *c, int count);
+    void searchCredit(Class *c, int count);
+
+
 # 3. 구현
 
 
