@@ -1,4 +1,5 @@
 ## 함수 설명
+
 + int Menu();    
 -> 실행시키고 싶은 메뉴를 골라 그 번호를 return하는 기능  
       
@@ -37,3 +38,12 @@
 
 
 ## 실행 결과
+
+Menu()
+![Menu()](https://github.com/Saon227/CRUD_mini_project/blob/aa5e66e8cdb2cbed4b923cd8448274ea86e5c19a/screenshots/Menu.jpg)
+
+
+
+
+
+
