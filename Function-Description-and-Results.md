@@ -2,37 +2,37 @@
 + int Menu();    
 -> 실행시키고 싶은 메뉴를 골라 그 번호를 return하는 기능  
       
-void listClass(Class *c, int count);    
++ void listClass(Class *c, int count);    
 -> readClass를 불러 저장된 내용 목록을 확인할 수 있는 기능      
        
-int selectDataNo(Class *c, int count);    
++ int selectDataNo(Class *c, int count);    
 -> 목록 중 원하는 번호를 선택하는 기능      
       
-int addClass(Class *c);    
++ int addClass(Class *c);    
 -> 수강하는 과목을 추가하는 기능      
       
-void readClass(Class c);    
++ void readClass(Class c);    
 -> 정해진 내용 목록을 확인할 수 있는 기능       
       
-int updateClass(Class *c);    
++ int updateClass(Class *c);    
 -> 추가된 과목의 내용을 수정하는 기능      
       
-int deleteClass(Class *c);    
++ int deleteClass(Class *c);    
 -> 추가된 과목을 삭제하는 기능      
       
-void saveData(Class *c, int count);    
++ void saveData(Class *c, int count);    
 -> 변경된 내용을 파일에 저장하는 기능      
       
-int loadData(Class *c);    
++ int loadData(Class *c);    
 -> 파일에 저장되어 있는 데이터를 불러오는 기능      
       
-void searchClass(Class *c, int count);    
++ void searchClass(Class *c, int count);    
 -> 수업명으로 검색하는 기능      
       
-void searchProf(Class *c, int count);    
++ void searchProf(Class *c, int count);    
 -> 교수명으로 검색하는 기능      
       
-void searchCredit(Class *c, int count);    
++ void searchCredit(Class *c, int count);    
 -> 학점으로 검색하는 기능    
 
 
