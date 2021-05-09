@@ -39,11 +39,18 @@
 
 ## 실행 결과
 
-Menu()
-![Menu()](https://github.com/Saon227/CRUD_mini_project/blob/aa5e66e8cdb2cbed4b923cd8448274ea86e5c19a/screenshots/Menu.jpg)
-
-
-
-
-
-
+Menu()    
+![Menu()](https://github.com/Saon227/CRUD_mini_project/blob/aa5e66e8cdb2cbed4b923cd8448274ea86e5c19a/screenshots/Menu.jpg)    
+    
+addClass()    
+![addClass()](https://github.com/Saon227/CRUD_mini_project/blob/aa5e66e8cdb2cbed4b923cd8448274ea86e5c19a/screenshots/addClass.jpg)    
+    
+readClass()/listClass()    
+![readClass()/listClass()](https://github.com/Saon227/CRUD_mini_project/blob/aa5e66e8cdb2cbed4b923cd8448274ea86e5c19a/screenshots/readClass,%20listClass.jpg)    
+    
+updateClass()    
+![updateClass()](https://github.com/Saon227/CRUD_mini_project/blob/aa5e66e8cdb2cbed4b923cd8448274ea86e5c19a/screenshots/updateClass.jpg)    
+    
+deleteClass()    
+![deleteClass()](https://github.com/Saon227/CRUD_mini_project/blob/aa5e66e8cdb2cbed4b923cd8448274ea86e5c19a/screenshots/deleteClass.jpg)     
+ 
