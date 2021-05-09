@@ -4,14 +4,10 @@
 저희 팀의 주제는 시간표를 저장하고 불러오고 검색할 수 있는 프로젝트입니다.   
 또한 이를 통해 GitHub와 git을 능숙하게 사용할 수 있게 되는 것이 저희 팀의 목표입니다.   
 
-# 2. 설계[설계](https://github.com/Saon227/CRUD_mini_project/wiki/%EC%84%A4%EA%B3%84)
+# 목차   
+## [설계](https://github.com/Saon227/CRUD_mini_project/wiki/%EC%84%A4%EA%B3%84)    
+## [멤버 소개](https://github.com/Saon227/CRUD_mini_project/wiki/%EB%A9%A4%EB%B2%84-%EC%86%8C%EA%B0%9C)    
+## [역할](https://github.com/Saon227/CRUD_mini_project/wiki/%EC%97%AD%ED%95%A0)     
 
-# 3. 팀 멤버
-22000050 김고은   
-22000274 박시진
-## 역할
-김고은 -> 구조체 정의, 위키 작성   
-박시진 -> 함수 정의, 기능 설명   
-함께 -> README 파일 작성, 함수 구현   
 
 
