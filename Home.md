@@ -1,3 +1,5 @@
+![timetable](https://github.com/Saon227/CRUD_mini_project/blob/c7fc5d9cf6a8c33911416d6206f2cbc03ed3f355/image/%EC%8B%9C%EA%B0%84%ED%91%9C.jpg)    
+
 # 1. 팀소개 및 주제
 안녕하세요 저희는 오픈소스 소프트웨어 실습을 수강 중인 김고은, 박시진입니다.   
 저희 팀의 주제는 시간표를 저장하고 불러오고 검색할 수 있는 프로젝트입니다.   
