@@ -1,5 +1,5 @@
 ## 함수 설명
-int Menu();    
++ int Menu();    
 -> 실행시키고 싶은 메뉴를 골라 그 번호를 return하는 기능  
       
 void listClass(Class *c, int count);    
