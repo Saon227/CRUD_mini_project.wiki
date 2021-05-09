@@ -1,2 +1,2 @@
-# Home   
-# Function Description and Results
+Home   
+Function Description and Results
